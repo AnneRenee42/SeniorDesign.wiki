@@ -8,9 +8,17 @@
        * [Level 0](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/Design.md)
        * [Level 1](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/design1.jpg)
        * [Level 2](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/design2.jpg)
-4. Project Tasks and Timeline
-5. PPT Slideshow
+4. [Project Tasks and Timeline](/AnneRenee42/SeniorDesign/blob/master/TaskMatrix.PNG)
+5. [PPT Slideshow](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/kea.pptx)
 6. Self-Assessment Essays
+   * [Jake Sebald](/AnneRenee42/SeniorDesign/blob/master/HomeworkEssays/JakeSebaldEssay.md)
+   * [Annie Meyer](/AnneRenee42/SeniorDesign/blob/master/HomeworkEssays/AnnieCapstoneAssessment.md)
+   * Joe Leanza - not in the class when this was assigned
+   * Zach Allison - not in the class when this was assigned
 7. Professional Biographies
-9. Budget
+   * [Jake Sebald](/AnneRenee42/SeniorDesign/blob/master/JakeSebaldBio.md)
+   * [Annie Meyer](/AnneRenee42/SeniorDesign/blob/master/AnnieMeyerBio.md)
+   * [Joe Leanza](/AnneRenee42/SeniorDesign/blob/master/JoeLeanza.md)
+   * [Zach Allison](/AnneRenee42/SeniorDesign/blob/master/ZacharyAllison.md)
+9. [Budget](/AnneRenee42/SeniorDesign/blob/master/Budget.md)
 10. Appendix
