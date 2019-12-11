@@ -22,3 +22,4 @@
    * [Zach Allison](/AnneRenee42/SeniorDesign/blob/master/ZacharyAllison.md)
 9. [Budget](/AnneRenee42/SeniorDesign/blob/master/Budget.md)
 10. Appendix
+   * [Fall Notes](/AnneRenee42/SeniorDesign/blob/master/Meeting%20Notes.md)
