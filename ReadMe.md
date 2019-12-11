@@ -1,4 +1,6 @@
-1. [Abstract](/AnneRenee42/SeniorDesign/blob/master/Abstract.md)
+1. Abstract
+     * [Team](/AnneRenee42/SeniorDesign/blob/master/team.md)
+     * [Abstract](/AnneRenee42/SeniorDesign/blob/master/Abstract.md)
 2. [Description](/AnneRenee42/SeniorDesign/blob/master/Project-Description.md)
 3. User Stories and Design Diagrams
    * [User Stories](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/User_Stories.md)
