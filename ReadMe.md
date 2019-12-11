@@ -9,7 +9,7 @@
        * [Level 1](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/design1.jpg)
        * [Level 2](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/design2.jpg)
 4. [Project Tasks and Timeline](/AnneRenee42/SeniorDesign/blob/master/TaskMatrix.PNG)
-5. [PPT Slideshow](/AnneRenee42/SeniorDesign/blob/master/kea.pptx)
+5. [PPT Slideshow](/AnneRenee42/SeniorDesign/blob/master/Kea%20PowerPoint.pptx)
 6. Self-Assessment Essays
    * [Jake Sebald](/AnneRenee42/SeniorDesign/blob/master/HomeworkEssays/JakeSebaldEssay.md)
    * [Annie Meyer](/AnneRenee42/SeniorDesign/blob/master/HomeworkEssays/AnnieCapstoneAssessment.md)
