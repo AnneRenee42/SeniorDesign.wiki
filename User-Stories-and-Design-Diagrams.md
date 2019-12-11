@@ -15,4 +15,4 @@ As the Cincinnati Zoo, I need the device to be safe for the Kea birds so they do
 # Design Diagrams
 
 
-
+![Design 1](design1.jpg)
