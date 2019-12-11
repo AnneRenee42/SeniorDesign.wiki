@@ -9,7 +9,7 @@
        * [Level 1](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/design1.jpg)
        * [Level 2](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/design2.jpg)
 4. [Project Tasks and Timeline](/AnneRenee42/SeniorDesign/blob/master/TaskMatrix.PNG)
-5. [PPT Slideshow](/AnneRenee42/SeniorDesign/blob/master/Design_Diagrams/kea.pptx)
+5. [PPT Slideshow](/AnneRenee42/SeniorDesign/blob/master/kea.pptx)
 6. Self-Assessment Essays
    * [Jake Sebald](/AnneRenee42/SeniorDesign/blob/master/HomeworkEssays/JakeSebaldEssay.md)
    * [Annie Meyer](/AnneRenee42/SeniorDesign/blob/master/HomeworkEssays/AnnieCapstoneAssessment.md)
@@ -19,7 +19,7 @@
    * [Jake Sebald](/AnneRenee42/SeniorDesign/blob/master/JakeSebaldBio.md)
    * [Annie Meyer](/AnneRenee42/SeniorDesign/blob/master/AnnieMeyerBio.md)
    * [Joe Leanza](/AnneRenee42/SeniorDesign/blob/master/JoeLeanza.md)
-   * [Zach Allison](/AnneRenee42/SeniorDesign/blob/master/ZacharyAllison.md)
+   * [Zach Allison](/AnneRenee42/SeniorDesign/blob/master/ZacharyAllisonBio.md)
 8. [Budget](/AnneRenee42/SeniorDesign/blob/master/Budget.md)
 9. Appendix 
    * [Fall Notes](/AnneRenee42/SeniorDesign/blob/master/Meeting%20Notes.md)
